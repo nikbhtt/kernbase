@@ -1,0 +1,19 @@
+{
+  "roles": {
+    "k8s-node-04": "container-host"
+  },
+  "waivers": [
+    {
+      "host": "k8s-node-04",
+      "check": "KB-N09",
+      "reason": "nodes used SLAAC during the IPv6 pilot (CHG-1042)",
+      "expires": "2026-11-30"
+    },
+    {
+      "host": "k8s-node-04",
+      "check": "KB-M03",
+      "reason": "image build cache runs from /var/tmp until the builder moves (CHG-1077)",
+      "expires": "2027-03-31"
+    }
+  ]
+}
