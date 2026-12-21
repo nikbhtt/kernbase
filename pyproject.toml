@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kernbase"
+version = "0.1.0"
+description = "Check Linux hosts against a kernel (sysctl), mount and module hardening baseline, with per-interface effective values, roles, expiring waivers and run-to-run drift"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+kernbase = "kernbase.cli:main"
+
+[tool.setuptools]
+packages = ["kernbase"]
